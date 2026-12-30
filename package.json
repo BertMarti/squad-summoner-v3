@@ -57,7 +57,7 @@
     "js-beautify": {
       "nopt": "^9.0.0"
     },
-    "minimatch": "^11.0.3",
+    "minimatch": "^11.0.31",
     "glob": "^14.0.3"
   }
 }
